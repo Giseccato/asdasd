@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gislaine Seccato Interior Design - Transforming spaces in Santo André, São Paulo. Residential and commercial interior design services.">
+    <title>Gislaine Seccato | Interior Design</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           1. VARIABLES & RESET
+           ========================================= */
+        :root {
+            --primary-color: #2C2C2C;       /* Sophisticated Black/Grey */
+            --accent-color: #C5A086;        /* Champagne/Beige Gold */
+            --bg-light: #F9F8F6;            /* Warm Off-White */
+            --bg-white: #FFFFFF;
+            --text-color: #555555;
+            --container-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        a { text-decoration: none; transition: 0.3s ease; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        /* =========================================
+           2. UTILITIES
+           ========================================= */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center { text-align: center; }
+
+        .section-header {
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .section-header span {
+            display: block;
+            color: var(--accent-color);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 400;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            border: 1px solid var(--primary-color);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: #fff;
+            color: #fff;
+        }
+
+        .btn-outline:hover {
+            background-color: #fff;
+            color: var(--primary-color);
+        }
+
+        /* =========================================
+           3. HEADER
+           ========================================= */
+        header {
+            background-color: var(--bg-white);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* =========================================
+           4. HERO SECTION
+           ========================================= */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                        url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* Stylish Interior */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            padding-top: 80px;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            color: #fff;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* =========================================
+           5. ABOUT US
+           ========================================= */
+        .about {
+            background-color: var(--bg-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img {
+            position: relative;
+        }
+
+        .about-img img {
+            width: 100%;
+            border-radius: 2px;
+        }
+
+        .about-img::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 50%;
+            height: 80%;
+            border: 5px solid var(--accent-color);
+            z-index: 0;
+        }
+
+        .about-img img {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .principal-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            display: inline-block;
+        }
+        
+        .principal-title {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            font-family: 'Lato', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
+
+        /* =========================================
+           6. SERVICES
+           ========================================= */
+        .services {
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 40px 30px;
+            text-align: center;
+            border: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        /* =========================================
+           7. ADVANTAGES / WHY CHOOSE US
+           ========================================= */
+        .advantages {
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+
+        .advantages .section-header h2 { color: #fff; }
+        
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .adv-item {
+            text-align: left;
+        }
+
+        .adv-item h3 {
+            color: var(--accent-color);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .adv-item p {
+            color: #ccc;
+        }
+
+        /* =========================================
+           8. OUR PROCESS
+           ========================================= */
+        .process {
+            background-color: var(--bg-white);
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-top: 50px;
+        }
+
+        .process-steps::after {
+            content: '';
+            position: absolute;
+            top: 25px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: #ddd;
+            z-index: 0;
+        }
+
+        .step {
+            position: relative;
+            z-index: 1;
+            background: var(--bg-white);
+            padding: 0 20px;
+            width: 30%;
+            text-align: center;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--accent-color);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 0 auto 20px;
+        }
+
+        /* =========================================
+           9. CONTACT FORM & INFO
+           ========================================= */
+        .contact {
+            background-color: var(--bg-light);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            background: #fff;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.05);
+        }
+
+        .contact-info {
+            background-color: #222;
+            color: #fff;
+            padding: 60px;
+        }
+
+        .contact-info h3 {
+            color: #fff;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .info-group {
+            margin-bottom: 30px;
+        }
+
+        .info-group h4 {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Lato', sans-serif;
+            margin-bottom: 10px;
+        }
+
+        .contact-form {
+            padding: 60px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            font-family: 'Lato', sans-serif;
+            background-color: #fcfcfc;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+
+        textarea.form-control {
+            height: 150px;
+            resize: none;
+        }
+
+        .btn-submit {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* =========================================
+           10. FOOTER
+           ========================================= */
+        footer {
+            background-color: #1a1a1a;
+            color: #666;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            .about-grid, .services-grid, .adv-grid, .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+            .hero-content h1 { font-size: 3rem; }
+            .process-steps { flex-direction: column; gap: 40px; }
+            .process-steps::after { display: none; }
+            .step { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Gislaine Seccato</div>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#process">Process</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Curating Timeless Interiors.</h1>
+            <p>Gislaine Seccato Interior Design creates bespoke environments in Santo André that blend aesthetic elegance with functional harmony, tailored to your unique lifestyle.</p>
+            <a href="#contact" class="btn btn-outline">Book a Consultation</a>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span>Our Studio</span>
+                <h2>The Art of Living Well</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Designing with Passion and Precision</h3>
+                    <p>Located in Santo André, São Paulo, Gislaine Seccato Interior Design is a specialized design firm dedicated to transforming ordinary spaces into extraordinary experiences. We believe that interior design is not just about decoration; it is about how a space feels and functions for those who inhabit it.</p>
+                    <p>With a keen eye for detail and a deep understanding of materials and lighting, we craft interiors that stand the test of time. Whether residential or corporate, our approach is deeply personal, collaborative, and rooted in Brazilian sophistication.</p>
+                    
+                    <div class="principal-name">
+                        Gislaine Roberta Belentani Seccato
+                        <span class="principal-title">Principal Interior Designer</span>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Interior Design Studio Work">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span>What We Offer</span>
+                <h2>Our Expertise</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#127968;</div> <h3>Residential Design</h3>
+                    <p>From complete home renovations to single-room makeovers in Santo André. We curate furniture, finishes, and layouts that reflect your personality and enhance comfort.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128188;</div> <h3>Corporate Interiors</h3>
+                    <p>We design productive and inspiring workspaces. Our commercial projects focus on brand identity, employee well-being, and optimizing spatial flow.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128207;</div> <h3>Decor Consultancy</h3>
+                    <p>For clients who need expert guidance without full-scale renovation. We assist with color palettes, art selection, and styling to elevate your existing environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span style="color: #fff; opacity: 0.8;">Why Choose Us</span>
+                <h2>The Design Difference</h2>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-item">
+                    <h3>&#10003; Personalized Approach</h3>
+                    <p>No two projects are the same. We listen intently to your needs, ensuring the final result is a true reflection of your vision, not just a trend.</p>
+                </div>
+                <div class="adv-item">
+                    <h3>&#10003; Local Expertise</h3>
+                    <p>Based in Santo André, we have established relationships with the best local suppliers and craftsmen in São Paulo, ensuring quality and reliability.</p>
+                </div>
+                <div class="adv-item">
+                    <h3>&#10003; Attention to Detail</h3>
+                    <p>From the initial concept sketch to the final cushion placement, we manage every detail, allowing you to enjoy a stress-free transformation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span>How It Works</span>
+                <h2>Our Design Journey</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Consultation & Concept</h4>
+                    <p>We meet to discuss your goals, budget, and style. We then create mood boards and initial layouts to visualize the potential of your space.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Development & Sourcing</h4>
+                    <p>We refine designs, create technical drawings, and source materials. We handle the procurement of furniture, fixtures, and finishes.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Installation & Reveal</h4>
+                    <p>We oversee the installation and styling. The final reveal is the moment your vision becomes a tangible, beautiful reality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's Create Something Beautiful.</h3>
+                    <p style="margin-bottom: 40px; color: #ccc;">Ready to elevate your space? Contact Gislaine Seccato Interior Design today to schedule your initial consultation.</p>
+                    
+                    <div class="info-group">
+                        <h4>Location</h4>
+                        <p>Santo André, São Paulo<br>Brazil</p>
+                    </div>
+                    
+                    <div class="info-group">
+                        <h4>Email Us</h4>
+                        <p>info@larissacastelointeriordesign.info</p>
+                    </div>
+
+                    <div class="info-group">
+                        <h4>Principal</h4>
+                        <p>Gislaine Roberta Belentani Seccato</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Subject (e.g. Residential Renovation)">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Gislaine Roberta Belentani Seccato - Interior Design Ltda. All Rights Reserved.</p>
+            <p>Santo André, SP | info@larissacastelointeriordesign.info</p>
+        </div>
+    </footer>
+
+</body>
+</html>
